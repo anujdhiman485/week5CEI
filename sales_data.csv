@@ -1,0 +1,8 @@
+user_id,transaction_date,region,product_category,sale_amount,city,age,subscription,status,email,username,price,store_id,raw_timestamp
+101,2025-01-01,West,Electronics,5000,Delhi,22,Premium,Active,anuj@gmail.com,anuj,5000,S101,2025-01-01 10:30:00
+102,2025-01-02,West,Furniture,3000,Mumbai,28,Premium,,rahul@gmail.com,rahul,3000,S102,2025-01-02 11:00:00
+103,2025-01-03,East,Electronics,7000,Delhi,35,Basic,Active,,rohit,7000,S101,2025-01-03 09:15:00
+104,2025-01-04,North,Furniture,4000,Chennai,19,Premium,Inactive,amit@gmail.com,amit,4000,S103,2025-01-04 14:20:00
+105,2025-01-05,West,Electronics,6000,Mumbai,25,Premium,Active,sneha@gmail.com,sneha,,S102,2025-01-05 15:45:00
+101,2025-01-01,West,Electronics,5000,Delhi,22,Premium,Active,anuj@gmail.com,anuj,5000,S101,2025-01-01 10:30:00
+106,2025-01-06,South,Furniture,2500,Pune,17,Basic,,test@gmail.com,,2500,S103,2025-01-06 16:00:00
